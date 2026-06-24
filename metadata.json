@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "Convert city names to coordinates, fetch live and 7-day forecast data from Open-Meteo, and generate intelligent, AI-powered weather recommendations and activity plans using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
